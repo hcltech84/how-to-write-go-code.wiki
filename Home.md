@@ -1,0 +1,1 @@
+How to write Go code: <https://go.dev/doc/code>
