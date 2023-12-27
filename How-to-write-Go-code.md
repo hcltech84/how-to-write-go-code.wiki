@@ -1,0 +1,3 @@
+- Package: collection of source files in the same directory
+- Module: collection of related packages
+- Repository: contains one or more modules
